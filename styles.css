@@ -110,10 +110,10 @@ footer{font-size:14.5px}
 /* ===== Premium v4: cinematic hero ===== */
 .hero-home{position:relative;border-radius:30px;overflow:hidden;padding:96px 48px 84px;margin-top:26px;
  border:1px solid rgba(214,184,120,.30);box-shadow:0 40px 100px rgba(0,0,0,.6);
- background:linear-gradient(90deg,rgba(5,6,10,.94) 30%,rgba(5,6,10,.55) 58%,rgba(5,6,10,.08) 82%),url('hero.webp') center/cover no-repeat}
+ background:linear-gradient(90deg,rgba(5,6,10,.94) 30%,rgba(5,6,10,.55) 58%,rgba(5,6,10,.08) 82%),url('hero.webp.svg') center/cover no-repeat}
 .hero-home h1{max-width:620px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
 .hero-home .sub{color:#C9CBD3}
-@media(max-width:720px){.hero-home{padding:56px 24px 48px;background:linear-gradient(180deg,rgba(5,6,10,.88),rgba(5,6,10,.72)),url('hero.webp') center/cover no-repeat}}
+@media(max-width:720px){.hero-home{padding:56px 24px 48px;background:linear-gradient(180deg,rgba(5,6,10,.88),rgba(5,6,10,.72)),url('hero.webp.svg') center/cover no-repeat}}
 
 /* ===== Premium v5: offer visuals + living hero ===== */
 .card-img{width:calc(100% + 64px);margin:-32px -32px 22px;height:190px;object-fit:cover;display:block;
